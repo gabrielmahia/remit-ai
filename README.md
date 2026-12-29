@@ -3,7 +3,7 @@
 > Smart remittance planning for Kenyans abroad. FX rates, M-Pesa transaction costs, provider comparison, and a conversational AI that helps you plan how much to send home — and when.
 
 [![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](LICENSE)
-[![Streamlit](https://img.shields.io/badge/Streamlit-Live-red)](https://remit-ai.streamlit.app)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Live-red)](https://tumapesanaai.streamlit.app)
 [![Gemini](https://img.shields.io/badge/Gemini-Free%20tier-blue)](https://aistudio.google.com)
 
 ## The problem
